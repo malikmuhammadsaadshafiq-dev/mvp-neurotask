@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "NeuroTask",
+    "slug": "neurotask",
+    "scheme": "neurotask",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}
